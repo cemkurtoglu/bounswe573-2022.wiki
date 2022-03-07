@@ -1,6 +1,6 @@
 # Week 1
 
-### What is Git, GitHub and its basic commands?
+### What is Git and  GitHub?
 
 Git is a free distributed version control system that is installed locally. It enables developers to manage project's source code history. You can track your changes and revert to previous builts. Github however is a clous based platform that levarages git tools. It enables other developers to contribute to the project and creates a collaborative environment.
 
