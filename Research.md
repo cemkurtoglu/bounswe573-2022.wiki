@@ -36,7 +36,8 @@ Sample Get Request
 
 ` Get ` ` page/title/MAIN_PAGE `
 
-``` yaml {
+``` json 
+{
     "items": [
         {
             "title": "Main_page",
@@ -54,6 +55,167 @@ Sample Get Request
             "redirect": true
         }
     ]
-} `  
+} 
+```
 
- 
+***
+
+# Week 2
+
+### What is Python and Django Framework?
+
+Python is an object-oriented, high-level programming language that is commonly used for website development, task automation, data analysis, and data visualization. Django is a python based open-source web framework that follows the model-template-views architectural pattern.
+
+### _Python Basics_
+
+If statements
+
+``` 
+if age > 18:
+    print("You are older than 18")
+else:
+    print(f'You are younger than 18, {age} is not allowed here')
+```
+
+```
+if ageRestriction:
+    print(f'Boolean worked: {ageRestriction}')
+else:
+    print('Boolean didnt work')
+```
+
+```
+if name == "Nick":
+    print(f'Name is: {name} and it is correct')
+else:
+    print('Something didnt work')
+```
+
+Functions
+
+```
+def hello():
+    print("\nHello World")
+
+
+hello() # calling a function
+```
+
+```
+def helloWithParam(someString):
+    print("Hello " + someString)
+
+helloWithParam("Cem")
+```
+
+```
+def helloWithParam1(name,age):
+    print("Hello {}, you are {} years old".format(name,age))
+
+helloWithParam1("Cem",20)
+```
+```
+# setting parameters to a value if the function is called without any parameters
+
+def helloWithParam2(name="John Doe", age=0):
+    print("Hello {}, you are {} years old".format(name,age))
+
+helloWithParam2()
+helloWithParam2("Cemile",30)
+helloWithParam2(30)
+```
+
+```
+def returnParam(name="John Doe", age=0):
+    return "Hello {}, you are {} years old".format(name,age)
+
+
+returnString = returnParam()
+
+print(returnString)
+```
+
+List
+
+```
+dognames = [ "fido", "Sean", "Sally", "Mark"]
+print(dognames)
+```
+```
+dognames.insert(0, "karabas") # instert to a specified index
+```
+```
+dognames[1] # get the list item from the specified index
+```
+```
+del(dognames[0]) # delete
+```
+```
+len(dognames) # size of the list in integer
+```
+Loops
+
+```
+# Similar to for-each java
+
+familyMembers = [ "Cem", "Mehmet", "Canan"]
+
+for member in familyMembers:
+    tempIndex = str(familyMembers.index(member))
+    print(member + " index " + tempIndex)
+```
+
+```
+# Similar to for i, i< size, i++
+
+for x in range(0,10):
+    print(x)
+```
+
+```
+someValue = 10
+
+while someValue < 18:
+    print("current value is: " + str(someValue))
+    someValue += 1
+```
+Dictionaries
+
+```
+# Similar to Map - Java
+
+dictioanirieList = {"Ahmet":5, "Ayse":7, "Irmak":56}
+
+print(dictioanirieList["Ahmet"])
+
+dictioanirieList["Cem"] = 9 # add a new item
+
+print(dictioanirieList)
+```
+
+Classes
+
+```
+class Human:
+
+    def __init__(self,humanName,humanAge): # Constructor
+        self.humanName = humanName
+        self.humanAge = humanAge
+
+    def returnParams(self):
+        return [self.humanName,self.humanAge]
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
