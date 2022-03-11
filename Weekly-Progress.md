@@ -20,3 +20,25 @@ https://github.com/cemkurtoglu/customFAB
 * Duration: 1.5 hour
 * Type of work: Implementation
 
+
+***
+
+
+# Week 2
+
+* Task: Learn Python Basics for Web Development
+* Duration: 2 hours
+* Type of work: Learning
+
+***
+
+* Task: Practice my skillsets - Complete a Python Web Development Tutorial
+* Duration: 6 hours
+* Type of work: Practice/Implementation
+
+***
+
+* Task: Create a basic portfolio website that can be editable through MySQL Database 
+* Duration: 3 hours
+* Type of work: Implementation
+
