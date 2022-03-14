@@ -207,6 +207,22 @@ class Human:
 ```
 
 
+### _Django Web Project Setup and Use_
+
+```
+virtualenv -p python3 . # in the directory folder
+
+django_admin startproject "project name" # start a project
+
+python3 manage.py runserver # run the webapp in localhost
+
+python3 manage.py startapp "app name" # creates the app
+
+python3 manage.py migrate # generates sql commands
+python3 manage.py makemigrations # executes sql commands - use those after creating a model class
+
+python3 manage.py createsuperuser # create an admin for database admin console
+```
 
 
 
