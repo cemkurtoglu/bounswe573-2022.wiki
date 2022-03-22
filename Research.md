@@ -236,7 +236,7 @@ python3 manage.py createsuperuser # create an admin for database admin console
 
 I will be developing a co-learning platform where people can join and share their skills in the form of blog posts, question posts and videos. The goal is to create interaction among other users in order to increase the quality of the content on the website so that users can have access to reliable information.
 
-#### Description
+#### Description - Draft
 
 I am envisioning a website that creates a collaborative environment for its users. Users can post questions and receive answers to their questions in the form of comments. Users' interaction with the system is going to be displayed in their profile pages so that other users are going to be able to go on to different user-profiles and make an assessment of how reliable their response is. The profile pages are going to display interactions data, personal descriptions, and information as well as collected badges. Badges are a rewarding mechanism that this website is going to use. Badges are going to be created by the users who are posting a question in order to attract more people to answer their questions. The question asker is going to be able to create custom logic for distributing the badges to others. Overall, the goal is to create an environment where people with proper knowledge and expertise answer the questions of information seekers in a reliable and trustworthy platform.
 
