@@ -42,3 +42,13 @@ https://github.com/cemkurtoglu/customFAB
 * Duration: 3 hours
 * Type of work: Implementation
 
+
+***
+
+# Week 4
+
+* Task: Plan - Work, Milestones, Deliverables
+* Duration: 3 hours
+* Type of work: Preperation
+
+***
