@@ -271,6 +271,11 @@ I am envisioning a website that creates a collaborative environment for its user
 
 #### Mockup
 
+Please click the link:
 
 https://miro.com/app/board/uXjVOBEsV-4=/?invite_link_id=853589760945
+
+Picture of the mockup 
+
+<img width="791" alt="Screen Shot 2022-03-29 at 17 25 00" src="https://user-images.githubusercontent.com/16313464/160634348-a59093e1-da5d-462e-9384-f38ad3fadbbd.png">
 
