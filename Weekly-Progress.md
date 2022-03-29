@@ -52,3 +52,17 @@ https://github.com/cemkurtoglu/customFAB
 * Type of work: Preperation
 
 ***
+
+# Week 5
+
+* Task: Create a mockup using Miro wireframe tool
+* Duration: 3 hours
+* Type of work: Design
+
+***
+
+* Task: Gathering functional requirements 
+* Duration: 1.5 hours
+* Type of work: Documentation
+
+***
