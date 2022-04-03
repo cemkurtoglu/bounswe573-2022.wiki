@@ -66,3 +66,11 @@ https://github.com/cemkurtoglu/customFAB
 * Type of work: Documentation
 
 ***
+
+# Week 6
+
+* Task: Milestone Deliverables 
+* Duration: 3 hours
+* Type of work: Documentation
+
+***
