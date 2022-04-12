@@ -74,3 +74,10 @@ https://github.com/cemkurtoglu/customFAB
 * Type of work: Documentation
 
 ***
+# Week 7
+
+* Task: 1st Milestone Delivered - Profile page and Profile Settings page 
+* Duration: 6 hours
+* Type of work: Development
+
+***
