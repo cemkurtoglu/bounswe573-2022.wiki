@@ -279,3 +279,12 @@ Picture of the mockup
 
 <img width="791" alt="Screen Shot 2022-03-29 at 17 25 00" src="https://user-images.githubusercontent.com/16313464/160634348-a59093e1-da5d-462e-9384-f38ad3fadbbd.png">
 
+***
+
+# Week 8
+
+### Initial Database tables from models.py classes. 
+
+
+<img width="937" alt="Screen Shot 2022-04-19 at 02 54 35" src="https://user-images.githubusercontent.com/16313464/164046637-ffda4dc5-fadb-44db-a7df-ddf903dc6040.png">
+
