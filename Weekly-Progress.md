@@ -81,3 +81,11 @@ https://github.com/cemkurtoglu/customFAB
 * Type of work: Development
 
 ***
+
+# Week 7
+
+* Task: 2nd Milestone in progress - Database tables creation for posts, comments, tags, likes and dislikes
+* Duration: 3 hours
+* Type of work: Development
+
+***
