@@ -82,7 +82,7 @@ https://github.com/cemkurtoglu/customFAB
 
 ***
 
-# Week 7
+# Week 8
 
 * Task: 2nd Milestone in progress - Database tables creation for posts, comments, tags, likes and dislikes
 * Duration: 3 hours
