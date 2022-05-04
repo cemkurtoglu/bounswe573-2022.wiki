@@ -89,3 +89,20 @@ https://github.com/cemkurtoglu/customFAB
 * Type of work: Development
 
 ***
+
+# Week 9 
+
+* Task: JS Ajax practice
+* Duration: 4 hours
+* Type of work: Learning for bug fixing and proper post submissions
+
+***
+
+# Week 10 
+
+* Task: Bug fixing
+* Duration: 4 hours
+* Type of work: Implementation
+
+
+***
