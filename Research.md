@@ -288,3 +288,7 @@ Picture of the mockup
 
 <img width="937" alt="Screen Shot 2022-04-19 at 02 54 35" src="https://user-images.githubusercontent.com/16313464/164046637-ffda4dc5-fadb-44db-a7df-ddf903dc6040.png">
 
+
+# Week 11
+
+[Docker Tutorial in order to deploy my application](https://www.youtube.com/watch?v=pTFZFxd4hOI)
