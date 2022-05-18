@@ -106,3 +106,19 @@ https://github.com/cemkurtoglu/customFAB
 
 
 ***
+
+# Week 11 
+
+* Task: Software Development
+* Duration: 5 hours
+* Type of work: Implementation
+
+
+***
+
+* Task: Containerization and Docker 
+* Duration: 2 hours
+* Type of work: Learning
+
+
+***
