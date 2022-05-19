@@ -309,8 +309,6 @@ Update repo
 
 ` git commit -am "remove .DS_Store files" `
 
-If you don't want to repeat it, it's possible to set this rule globally.
-
 See what git is currently tracking
 
 ` git ls-files `
