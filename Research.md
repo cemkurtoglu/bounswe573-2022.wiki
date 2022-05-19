@@ -292,3 +292,24 @@ Picture of the mockup
 # Week 11
 
 [Docker Tutorial in order to deploy my application](https://www.youtube.com/watch?v=pTFZFxd4hOI)
+
+
+## Remove .DS_Store File from Git Repo
+
+
+If you had already add .DS_Store files into a git repo, you have to delete it using command below:
+
+` find . -name .DS_Store -print0 | xargs -0 git rm -f --ignore-unmatch`
+
+Append a rule to .gitignore file
+
+` echo .DS_Store >> .gitignore `
+
+Update repo
+
+` git commit -am "remove .DS_Store files" `
+
+If you don't want to repeat it, it's possible to set this rule globally.
+
+
+
