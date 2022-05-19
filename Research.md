@@ -311,5 +311,12 @@ Update repo
 
 If you don't want to repeat it, it's possible to set this rule globally.
 
+See what git is currently tracking
+
+` git ls-files `
+
+Remove the files and folders that are unnecessary by git to track
+
+` git rm -r --cached path_to_your_folder/ `
 
 
