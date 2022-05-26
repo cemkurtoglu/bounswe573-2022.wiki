@@ -1,7 +1,7 @@
 ## Learning Materials and HTML Template
 
-### HERE YOU CAN FIND THE LEARNING MATERIAL AND HTML TEMPLATE THAT I USED FOR THIS PROJECT
-
+_HERE YOU CAN FIND THE LEARNING MATERIAL AND HTML TEMPLATE THAT I USED FOR THIS PROJECT_
+***
 
 **HTML TEMPLATE**: https://themeforest.net/item/olympus-html-social-network-toolkit/19755363
 
