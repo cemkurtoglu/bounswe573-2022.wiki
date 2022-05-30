@@ -32,3 +32,8 @@
 17.	The user should be able to edit his/her email address, address, name, last name, account credentials, hobbies and interests and profile picture from the profile settings page.
 18.	The user should be able create a custom learning space where they can follow a group of other users and only see relevant information that would be filtered based on the tags of the posts.
 19.	The custom learning spaces should be accessed through the home page.
+
+# Final Database ER Diagram
+
+<img width="1449" alt="Screen Shot 2022-05-30 at 14 52 34" src="https://user-images.githubusercontent.com/16313464/170986963-dbc599d5-3035-4fd3-9ebd-a93e4692406c.png">
+
