@@ -277,7 +277,8 @@ causing the server to shut down. This is the public ip
 
 # Design
 
-## ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image2.png){width="5.920833333333333in" height="4.8381944444444445in"}[^2]Database Design
+## 
+<img width="427" alt="image" src="https://user-images.githubusercontent.com/16313464/171201295-71a39ebb-7349-4460-a93e-04342d5436c5.png">
 
 This is the ER diagram of the final database. Here you can see the
 relationship of different database tables.
@@ -306,25 +307,27 @@ relationship of different database tables.
 
 ## Mockups and Images
 
-### ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image3.png){width="6.705555555555556in" height="5.584027777777778in"}[^3]General View of the mockup
+### 
+<img width="482" alt="image" src="https://user-images.githubusercontent.com/16313464/171201659-9d817108-04d9-4ced-980f-0b1f42747bb3.png">
+General View of the mockup
 
 ## 
 
-## ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image4.png){width="2.428472222222222in" height="4.648611111111111in"}Authentication
-
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image5.png){width="2.566666666666667in"
-height="3.473611111111111in"}![](vertopal_f86a35265c804db1972ef01395dc486c/media/image6.png){width="4.833333333333333in"
-height="3.501388888888889in"}This is the authentication page where the
+## 
+<img width="534" alt="image" src="https://user-images.githubusercontent.com/16313464/171201989-f190b5e9-7761-4d08-ad30-a8b1dcbed64a.png">
+Authentication
+This is the authentication page where the
 user can either choose to login or create an account through the buttons
 on the left side of the white box. If you look closely the selected
 pages are highlighted with orange.
 
 ## Home Page
 
-### ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image7.png){width="5.381944444444445in" height="5.089583333333334in"}Home tab
+### 
+<img width="388" alt="image" src="https://user-images.githubusercontent.com/16313464/171202077-352e2793-c006-462d-ad0b-67d274bd5178.png">
+Home tab
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image8.png){width="2.3875in"
-height="5.122916666666667in"}This is the first page that you see once
+This is the first page that you see once
 you are logged in. At home page you can create posts and browse through
 the tabs such as explore, home and social spaces. As you see the mockup
 and actual design is very similar. The majority of the applications
@@ -346,10 +349,8 @@ At home tab you can only see the posts of the user that you are
 following. In this case Suzan Uskudarli is following Tolga Albayrak and
 that's why she is seeing his latest blog post.
 
-### ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image9.png){width="4.506944444444445in" height="5.560416666666667in"}Explore tab
+### <img width="325" alt="image" src="https://user-images.githubusercontent.com/16313464/171202168-c0d29004-63db-4841-96fe-d6c8322f8ecc.png">Explore tab
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image10.png){width="2.8958333333333335in"
-height="5.686111111111111in"}
 
 In this page you see every user's posts including your own. The
 intention is to create an environment where the users can see different
@@ -357,20 +358,16 @@ types of content and if they like it they can browse through their
 profile and follow them. However, this page is not tailored to every
 person's interest. It is showing all the posts in the system.
 
-### ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image11.png){width="2.73125in" height="5.598611111111111in"}Social Spaces tab
+### <img width="417" alt="image" src="https://user-images.githubusercontent.com/16313464/171202216-9d77860d-01d6-4cd9-bb3b-497e43ce5daa.png">Social Spaces tab
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image12.png){width="5.783333333333333in"
-height="5.011805555555555in"}
 
 In this tab the user can see the social learning spaces that he/she is
 currently enrolled. Also he/she can create a space from scratch or find
 an already created space by clicking on the new space button.
 
-#### ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image13.png){width="3.089583333333333in" height="5.480555555555555in"}New Space -- Create Space
-
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image14.png){width="3.629166666666667in"
-height="4.397222222222222in"}![](vertopal_f86a35265c804db1972ef01395dc486c/media/image15.png){width="2.71875in"
-height="4.490972222222222in"}
+#### 
+<img width="261" alt="image" src="https://user-images.githubusercontent.com/16313464/171202304-23599878-e964-4421-af4a-d105ac6757a9.png">
+New Space -- Create Space
 
 In social spaces tab you can create or register to social spaces. The
 picture on the left is a pop window for selecting the already created
@@ -380,9 +377,7 @@ with people who you want to engage with within that social space. You
 can only select the people that you are following.
 
 ## Social Space
-
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image16.png){width="5.430555555555555in"
-height="5.972029746281715in"}
+<img width="430" alt="image" src="https://user-images.githubusercontent.com/16313464/171202370-f765eb52-16df-4194-8fbb-102ad694b601.png">
 
 This is the main page for social spaces. On the right side you are
 seeing the posts of the people who are registered to this social space.
@@ -397,8 +392,7 @@ other members.
 
 ### Social Space Topics
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image17.png){width="5.970710848643919in"
-height="5.823611111111111in"}
+<img width="430" alt="image" src="https://user-images.githubusercontent.com/16313464/171202443-99d98f1a-54d2-4fb3-8f37-bc816f02022b.png">
 
 This is the topics page of the social spaces. This is where social space
 members interact one and other related to the context of the social
@@ -415,8 +409,7 @@ website don't have an access to these spaces without registering.
 
 ### Creating post mechanism
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image18.png){width="5.722916666666666in"
-height="5.4944444444444445in"}
+<img width="463" alt="image" src="https://user-images.githubusercontent.com/16313464/171202523-70bda71d-439f-467b-bb11-58a61fa142b7.png">
 
 There are 4 types of posts. These are video, question, blog and
 questionnaire. Each post has different tabular views for posting. At the
@@ -424,17 +417,18 @@ next page you'll see the actual finished pages of different posting
 mechanism views. However, the questionnaire post mechanism is not
 implemented yet.
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image19.png){width="6.432692475940508in"
-height="2.4461318897637794in"}![](vertopal_f86a35265c804db1972ef01395dc486c/media/image20.png){width="6.489869860017498in"
-height="1.8942300962379703in"}![](vertopal_f86a35265c804db1972ef01395dc486c/media/image21.png){width="4.876388888888889in"
-height="6.295833333333333in"}![](vertopal_f86a35265c804db1972ef01395dc486c/media/image22.png){width="3.2527471566054245in"
-height="1.7788462379702537in"}
 
-### ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image23.png){width="4.518055555555556in" height="1.7013888888888888in"}Different Post Views
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image24.png){width="3.73623687664042in"
-height="3.9400634295713037in"}![](vertopal_f86a35265c804db1972ef01395dc486c/media/image25.png){width="2.7375in"
-height="3.533333333333333in"}These are the 3 different post types. The
+### Different Post Views
+
+
+<img width="197" alt="image" src="https://user-images.githubusercontent.com/16313464/171202641-7175cc5b-1fc0-4559-af2b-c296924682c6.png">
+<img width="269" alt="image" src="https://user-images.githubusercontent.com/16313464/171202663-d16dd2e3-54df-4b98-b4fe-d434b1598245.png">
+<img width="326" alt="image" src="https://user-images.githubusercontent.com/16313464/171202684-0cf5b988-87c9-4359-aee0-228f10df2397.png">
+
+
+
+These are the 3 different post types. The
 pictures on the left is showing question post, blog post and a video
 post. Once the post is created by the user these posts are displayed in
 either home tab or explore tab in this fashion. These posts can also be
@@ -445,8 +439,7 @@ functionalities are not implemented yet.
 
 ### Blog post
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image26.png){width="9.72638888888889in"
-height="4.719444444444444in"}This is the blog post page. If you like the
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/16313464/171202730-8a4a6235-87f3-4be5-a6fb-2ef6a526ca20.png">This is the blog post page. If you like the
 post and want to go on and read more about it you can click on the blog
 post button that is highlighted in orange and you'll be directed to this
 page. On top you'll see the associated tag to this post, the title of
@@ -454,8 +447,8 @@ the post, the author and the image. The below part is the blog content.
 
 ## Profile Page
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image27.png){width="6.047916666666667in"
-height="5.6715277777777775in"}
+<img width="414" alt="image" src="https://user-images.githubusercontent.com/16313464/171202946-eb0d3b22-b051-4e98-b8d6-2ccf00ae9799.png">
+
 
 This is the view of the profile page. This page is accessible through
 the navbar. If you click on your name on the top right side, you'll be
@@ -468,12 +461,15 @@ middle you are seeing the posts that you have created. The Stats part on
 the right side is not finished yet but the it will display the total
 like, total comments and total shares.
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image28.png){width="5.752083333333333in"
-height="5.968055555555556in"}This is the view when you click on other
+<img width="435" alt="image" src="https://user-images.githubusercontent.com/16313464/171202835-5d553971-21ca-4bc7-b51b-130cf960d61a.png">
+This is the view when you click on other
 peoples names. You get access to see their profile pages and you can
 follow or unfollow them by clicking a button under their name.
 
-## ![](vertopal_f86a35265c804db1972ef01395dc486c/media/image29.png){width="9.72638888888889in" height="4.9319444444444445in"}Profile Settings Page
+## Profile Settings Page
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/16313464/171202992-34f19701-22c3-4f2e-be67-427b7cd360c9.png">
+
 
 This is the profile settings page where you can update your personal
 information along with change background and profile pictures.
@@ -504,8 +500,7 @@ Once the installation is complete you should update your settings.py
 files database part with your db settings. Below is my current local
 machine settings.
 
-![](vertopal_f86a35265c804db1972ef01395dc486c/media/image30.png){width="4.665399168853893in"
-height="2.2961625109361328in"}
+<img width="336" alt="image" src="https://user-images.githubusercontent.com/16313464/171203080-a293a3cd-48f6-4e8e-965a-997fd8989e35.png">
 
 Once there is a DB up and running, then we can make the migrations for
 each application
